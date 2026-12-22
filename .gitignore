@@ -1,0 +1,10 @@
+# Terraform working folder (downloaded providers)
+.terraform/
+
+# State files, these can hold account details
+*.tfstate
+*.tfstate.*
+
+# Crash logs and local variable files
+crash.log
+*.tfvars
